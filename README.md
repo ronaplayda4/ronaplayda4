@@ -37,6 +37,17 @@ I specialize in building secure environments using Windows Server, Ubuntu, and K
 
 ---
 
+## 🧾 Certifications & Training
+- 🛡️ **CompTIA Security+ (Certified)**
+- 🎓 **A.S. in Cybersecurity** – Manchester Community College (Graduated)
+- 🎓 **B.S. in Information Technology – Cybersecurity** – Southern New Hampshire University (Current)
+- 🔍 **TryHackMe Blue Team Labs** – Incident Response, Threat Detection, SIEM, and Malware Analysis  
+- 💻 **Hands-on Forensics Tools** – Autopsy, FTK Imager, and Memory Forensics using Volatility  
+- 🧰 **Windows Server & Active Directory Administration**  
+- ☁️ **Network Security Fundamentals** – Firewalls, VPNs, IDS/IPS
+
+---
+
 ## 🛠️ Technical Skills
 **Operating Systems:** Windows Server, Ubuntu, Kali Linux  
 **Security Tools:** ELK Stack, Sysmon, Winlogbeat, Nessus, Autopsy, FTK Imager  
