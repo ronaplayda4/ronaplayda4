@@ -1,92 +1,58 @@
-# Hi, I'm Rona Playda 👋
+# Rona Playda - SOC and Threat-Hunting Portfolio
 
-## Cybersecurity Student | CompTIA Security+ Certified
+A personal collection of my threat hunts, detection queries, and MITRE ATT&CK-mapped investigations completed while actively learning with the MYDFIR SOC Community.
 
-I am a cybersecurity student developing hands-on experience in SOC analysis, incident investigation, network defense, and malware analysis. I use simulated environments and home labs to practice investigating alerts, analyzing logs, configuring security controls, and documenting technical findings.
+This repository demonstrates my growth as an aspiring SOC analyst and shows how I investigate alerts, hunt for suspicious activity, analyze evidence, and document findings.
 
-I am currently completing my bachelor's degree in cybersecurity, with an expected graduation date of March 2027.
+## 📂 Repository Structure
 
-## Current Focus
+* `/Detection-Queries/` - Reusable KQL and SPL queries
+* `/Hunts/` - Completed threat hunts and mini-challenges
+* `/Investigations/` - Completed case reports with screenshots, queries, and supporting evidence
 
-- SOC alert triage and incident investigation
-- Microsoft Sentinel and Defender XDR
-- Splunk searches and Windows Event Log analysis
-- Phishing and identity-based attack investigations
-- Network segmentation and firewall configuration
-- Static and dynamic malware-analysis fundamentals
-- Active Directory security and authentication events
+## 📑 Detection Queries
 
-## Tools and Technologies
+Each detection query includes:
 
-### SIEM and Security Monitoring
+* **Objective:** What the query is designed to find
+* **Suspicious Indicators:** What analysts should review
+* **Query:** The KQL or SPL detection logic
 
-- Microsoft Sentinel
-- Microsoft Defender XDR
-- Splunk
-- Elastic Stack
-- Wazuh
-- Sysmon
+## 🧩 Threat Hunts
 
-### Network Security
+Each threat-hunting report includes:
 
-- Wireshark
-- Suricata
-- Zeek
-- GNS3
-- pfSense
-- Nmap
-- Nessus
+* **Technique:** MITRE ATT&CK ID and name
+* **Summary:** Description of the suspicious behavior
+* **Detection Strategy:** Relevant logs and indicators
+* **KQL/SPL:** Queries used during the hunt
+* **Triage and Investigation:** Evidence reviewed and decisions made
+* **Mitigation and Remediation:** Recommended response actions
 
-### Malware Analysis Lab
+## 🧾 Investigations
 
-- FlareVM
-- REMnux
-- FakeNet-NG
-- Ghidra
-- IDA Free
-- x64dbg
-- CFF Explorer
+My investigation reports include:
 
-### Systems and Virtualization
+* Investigation findings
+* Who, what, when, where, why, and how
+* Queries and supporting screenshots
+* MITRE ATT&CK mapping
+* Final verdict and recommendations
+* Improvements based on MYDFIR community feedback
 
-- Windows 11
-- Windows Server
-- Active Directory
-- Ubuntu Linux
-- Kali Linux
-- VMware Workstation
+## 🎯 Purpose
 
-## Featured Project
+This portfolio demonstrates my developing skills in:
 
-### [Secure Network Restructuring Using GNS3 and pfSense](https://github.com/ronaplayda4/gns3-secure-network-restructuring)
+* 💻 Detection development
+* 🔍 Threat hunting
+* 📝 SOC alert triage and investigation
+* 🗂️ MITRE ATT&CK mapping
+* 📊 Evidence-based security analysis
+* 🤝 Clear case documentation
 
-Designed and documented a simulated organizational network using VLAN segmentation and pfSense firewall rules.
+I will continue updating this portfolio as I complete more investigations, apply community feedback, and strengthen my practical SOC analyst skills.
+## 🔗 Connect With Me
 
-- Separated Customer Experience, Human Resources, and server networks
-- Configured VLANs and switch access ports
-- Allowed HTTP and HTTPS only to the designated WebServer
-- Blocked unnecessary inbound web traffic to other systems
-- Applied least privilege and CIA-triad principles
-
-## Hands-On Investigation Experience
-
-- Investigated simulated password-spraying activity using Defender XDR
-- Analyzed phishing-email evidence using Microsoft Sentinel and Defender XDR
-- Practiced investigating suspicious RDP activity and external source IP addresses
-- Used Splunk and KQL to search authentication, endpoint, and network events
-- Documented findings, investigation scope, verdicts, and recommended response actions
-
-## Education and Certification
-
-- CompTIA Security+ certified
-- Bachelor’s degree in Cybersecurity — expected March 2027
-- Associate degree in Cybersecurity
-- Continuing hands-on training through TryHackMe and cybersecurity lab environments
-
-## Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/rona-playda-705b5927b)
-- [Portfolio](https://ronaplayda4.github.io)
-- [TryHackMe](https://tryhackme.com/p/rplayda)
-
-> All projects and investigations displayed here were completed in authorized educational or simulated lab environments.
+- [LinkedIn – Rona Playda](https://www.linkedin.com/in/rona-playda-705b5927b/)
+- [GitHub – ronaplayda4](https://github.com/ronaplayda4)
