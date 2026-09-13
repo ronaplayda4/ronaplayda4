@@ -20,3 +20,4 @@ Investigated a Windows Run registry modification alert using Microsoft Defender 
 ### Network Malware Traffic Analysis
 Analyzed network traffic using Zeek, Suricata, and Wireshark to identify suspicious connections, HTTP activity, transferred files, and indicators associated with malicious behavior.
 
+
