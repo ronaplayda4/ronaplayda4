@@ -1,7 +1,7 @@
 
 # Hi, I'm Rona Playda 👋
 
-### Aspiring SOC Analyst | CompTIA Security+ | Cybersecurity Student
+### SOC Analyst | CompTIA Security+ | Cybersecurity Student
 
 I am a cybersecurity student building hands-on experience in SOC investigations, threat hunting, network traffic analysis, and malware analysis.
 
@@ -19,3 +19,4 @@ Investigated a Windows Run registry modification alert using Microsoft Defender 
 
 ### Network Malware Traffic Analysis
 Analyzed network traffic using Zeek, Suricata, and Wireshark to identify suspicious connections, HTTP activity, transferred files, and indicators associated with malicious behavior.
+
