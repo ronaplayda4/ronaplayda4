@@ -1,23 +1,33 @@
+# Rona Playda
 
-# Hi, I'm Rona Playda 👋
+**SOC Analyst · CompTIA Security+ · Cybersecurity B.S. candidate**
 
-### SOC Analyst | CompTIA Security+ | Cybersecurity Student
+[Portfolio](https://ronaplayda4.github.io/) · [Threat hunts](https://github.com/ronaplayda4/MYDFIR-Forge-Threat-Hunt-Portfolio)
 
-I am a cybersecurity student building hands-on experience in SOC investigations, threat hunting, network traffic analysis, and malware analysis.
+I investigate suspicious activity across Windows, Linux, cloud identities and network traffic. In each case, I build a timeline, check the alert against a second source and explain what the evidence supports.
 
-My hands-on training includes Microsoft Defender XDR, Microsoft Sentinel, Splunk, Wireshark, Zeek, Suricata, YARA, REMnux, and GNS3.
+## Featured investigation · NemesIIS
 
-I am currently completing my Bachelor's degree in Cybersecurity and developing my investigative skills through hands-on labs and the MYDFIR SOC community.
+### What ran before the web shell appeared?
 
-## 🔍 Featured SOC Investigations
+In a MYDFIR lab, I used **Splunk** to trace an IIS compromise from a web server to a domain controller. I compared the first process launches with the web shell file creation time and found that the attacker could already run commands.
 
-### Cloud Identity Account Compromise
-Investigated suspicious authentication activity involving multiple failed logins followed by successful access. Reviewed identity activity, correlated related security events, and documented the investigation findings and final verdict.
+> **The finding that changed my assessment**  
+> A Windows service reported a startup failure. Just **38 milliseconds earlier**, Sysmon had recorded its executable running as SYSTEM on the domain controller. That timestamp changed how I assessed the impact.
 
-### Microsoft Defender XDR – Run Registry Investigation
-Investigated a Windows Run registry modification alert using Microsoft Defender XDR. Reviewed the attack story, timeline, process activity, supporting evidence, and related indicators to determine whether the activity was malicious or benign.
+[**Read the investigation and see the Splunk searches →**](https://github.com/ronaplayda4/NemesIIS-IIS-Exploitation-and-Lateral-Movement) · [PDF report](https://github.com/ronaplayda4/NemesIIS-IIS-Exploitation-and-Lateral-Movement/blob/main/NemesIIS_Incident_Investigation_Splunk_Rona_Playda.pdf)
 
-### Network Malware Traffic Analysis
-Analyzed network traffic using Zeek, Suricata, and Wireshark to identify suspicious connections, HTTP activity, transferred files, and indicators associated with malicious behavior.
+## Selected casework
 
+| Investigation | How I reached my assessment |
+| --- | --- |
+| [Linux backdoor](https://github.com/ronaplayda4/SOC-Linux-Backdoor-Investigation) | I traced suspicious SSH access to malicious process execution and reviewed outbound connections in Defender XDR. **High-severity true positive.** |
+| [Windows registry alert](https://github.com/ronaplayda4/microsoft-defender-xdr-run-registry-investigation.) | I checked the process tree, digital signatures and recurring `RunOnce` changes. The evidence pointed to a Microsoft Edge update and cleanup. **Benign.** |
+| [Microsoft 365 identity compromise](https://github.com/ronaplayda4/cloud-identity-compromise-investigation) | I used KQL in Sentinel and Defender XDR to investigate a successful sign-in after several unsuccessful attempts and assess the surrounding account activity. |
+| [DarkGate and Sliver network traffic](https://github.com/ronaplayda4/zeek-suricata-malware-traffic-analysis) | I worked through two separate packet captures, tracing DarkGate delivery with Zeek and Suricata and examining Sliver command-and-control alerts in Suricata. |
 
+## More hands-on work
+
+[Network discovery with Wireshark](https://github.com/ronaplayda4/mitre-attack-network-service-discovery-wireshark) · [YARA rule tuning with REMnux](https://github.com/ronaplayda4/remnux-yara-rule-development-and-tuning) · [GNS3 and VMware lab](https://github.com/ronaplayda4/gns3-vmware-network-infrastructure-lab)
+
+I’m completing my bachelor’s degree in cybersecurity and practicing incident response through MYDFIR Forge. The investigations above use training environments and controlled captures.
