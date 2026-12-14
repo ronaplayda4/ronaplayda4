@@ -5,6 +5,7 @@
 [Portfolio](https://ronaplayda4.github.io/) · [Threat hunts](https://github.com/ronaplayda4/MYDFIR-Forge-Threat-Hunt-Portfolio)
 
 I investigate suspicious activity across Windows, Linux, cloud identities and network traffic. In each case, I build a timeline, check the alert against a second source and explain what the evidence supports.
+
 ## 🤝 Let's Connect
 
 I'm open to opportunities in SOC Analysis, Security Operations,
@@ -13,8 +14,9 @@ Threat Hunting, and Incident Response.
 📍 Manchester, NH | Open to Remote Opportunities
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rona-playda-705b5927b/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](rona.playda2026@outlook.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge)](mailto:rona.playda2026@outlook.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-008080?style=for-the-badge&logo=github&logoColor=white)](https://ronaplayda4.github.io/)
+
 ## Featured investigation · NemesIIS
 
 ### What ran before the web shell appeared?
