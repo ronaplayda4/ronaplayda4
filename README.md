@@ -1,6 +1,6 @@
 # Rona Playda
 
-**SOC Analyst · CompTIA Security+ · Cybersecurity B.S. **
+**SOC Analyst · CompTIA Security+ · Cybersecurity B.S.**
 
 [Portfolio](https://ronaplayda4.github.io/) · [Threat hunts](https://github.com/ronaplayda4/MYDFIR-Forge-Threat-Hunt-Portfolio)
 
